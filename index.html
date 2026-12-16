@@ -143,7 +143,7 @@ body { background: #12060a; }
 .cp-dots button.on{background:var(--teal);border-color:var(--teal);transform:scale(1.5)}
 .cp-count{position:absolute;right:22px;bottom:9vh;font:600 12px system-ui,sans-serif;letter-spacing:.25em;color:var(--gold)}
 .cp-after{position:relative;z-index:2;margin-top:-32px;border-radius:32px 32px 0 0;background:radial-gradient(1200px 600px at 50% 0,#2a0c14,#12060a);box-shadow:0 -30px 80px rgba(0,0,0,.7);padding-top:20px}
-@media(max-width:600px){.cp-cap2{bottom:7vh}.cp-cap2 p:last-child{font-size:16px}.cp-dots{right:12px}.cp-count{display:none}}
+@media(max-width:600px){.cp-cap2{bottom:7vh}.cp-cap2 p:last-child{font-size:16px}.cp-dots{right:12px}.cp-count{display:none}.cp-car{overflow:hidden}.cp-sec{padding-bottom:104px}.cp-car-sec .cp-car-cap,.cp-car-cap{margin-bottom:8px}.cp-sec{scroll-margin-top:78px}}
 .cp{overflow-x:clip!important;overflow:visible}
 .cp-car-sec{overflow:hidden}.cp-by-nav{display:flex;align-items:center;gap:10px;margin-right:auto;margin-left:14px}
 .cp-by-nav i{width:1px;height:30px;background:rgba(247,230,176,.4)}
@@ -374,7 +374,7 @@ const ring=document.getElementById('ring');
 const phone=window.innerWidth<=700;const radius=(function(){var fw=ring.offsetWidth||320;return phone?Math.round(fw/(2*Math.tan(Math.PI/n))*0.97):Math.round(Math.max(560,170/Math.tan(Math.PI/n)))})();
 shots.forEach((s,i)=>{const b=$(`<button type="button" class="cp-face" style="transform:rotateY(${i*step}deg) translateZ(${radius}px)" aria-label="Open ${s.title}">${__pic(s,"(max-width:640px) 62vw, 30vw"," loading=\"lazy\" decoding=\"async\" draggable=\"false\"")}<span>${s.title}</span></button>`);b.onclick=()=>{if(!moved)openLb(i)};ring.appendChild(b)});
 function cur(){return((Math.round(-angle/step)%n)+n)%n}
-function render(){ring.style.transform=`translateZ(-${radius}px) rotateY(${angle}deg)`;const c=cur();[...ring.children].forEach((f,i)=>{f.classList.toggle('is-front',i===c);if(phone){const d=Math.min(Math.abs(i-c),n-Math.abs(i-c));f.style.visibility=d>1?'hidden':'visible'}});document.getElementById('now').textContent=shots[c].title}
+function render(){ring.style.transform=`translateZ(-${radius}px) rotateY(${angle}deg)`;const c=cur();[...ring.children].forEach((f,i)=>{f.classList.toggle('is-front',i===c);if(phone){const d=Math.min(Math.abs(i-c),n-Math.abs(i-c));f.style.visibility=d>0?'hidden':'visible';f.style.zIndex=d===0?'9':'0'}});document.getElementById('now').textContent=shots[c].title}
 render();
 if(phone){setInterval(()=>{if(auto){angle-=step;render()}},2800)}else{setInterval(()=>{if(auto){angle-=.25;render()}},16)}
 const car=document.getElementById('car');
