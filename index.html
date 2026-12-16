@@ -458,7 +458,7 @@ groups.forEach(function(g,gx){var shots=g.shots||[],start=gi;gi+=shots.length;
   gh+='<div class="cp-room-grid'+(room.layout==='art'?' is-art':'')+'"'+(g.cols?' style="grid-template-columns:repeat('+g.cols+',1fr)"':'')+'>';
   gh+=shots.map(function(s,k){var i=start+k;
     var num=('0'+(i+1)).slice(-2);
-    return '<button type="button" class="cp-tilt'+(room.layout==='art'?'':(i===0?' is-lead':''))+'" data-i="'+i+'"><img src="'+s.src+'" alt="'+s.title+'" loading="lazy" decoding="async"><i class="cp-glare"></i><span class="cp-cap"><b>'+s.title+'</b><small>'+num+'</small></span>'+(room.layout==='art'&&s.note?'<span class="cp-artnote">'+s.note+'</span>':'')+'</button>';
+    return '<button type="button" class="cp-tilt'+(room.layout==='art'?'':(i===0?' is-lead':''))+'" data-i="'+i+'"><img src="'+s.src+'" alt="'+s.title+'" decoding="async"><i class="cp-glare"></i><span class="cp-cap"><b>'+s.title+'</b><small>'+num+'</small></span>'+(room.layout==='art'&&s.note?'<span class="cp-artnote">'+s.note+'</span>':'')+'</button>';
   }).join('')+'</div>';
 });
 let hydrated=false;function hydrate(){if(hydrated)return;hydrated=true;body.innerHTML=gh+(room.note?'<p class="cp-room-note">'+room.note+'</p>':'');wireDl();wireTilt();}
