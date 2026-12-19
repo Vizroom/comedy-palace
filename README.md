@@ -53,3 +53,18 @@ edge, the brand mockup rect, and which hero file the phone actually chose.
 - Phone (390x844, throttled Slow 4G): first screen ~600 KB, full walk ~2.74 MB.
 - Not included here: comedy-palace-offline.html, the 35 MB single-file build this
   split build replaced. It is regenerable from these sources.
+
+## 2026-12-19: furniture and joinery section, shop drawing sheets
+
+- New room `furniture` (FURNITURE, fabOrder 8): the 28 study sheets of the R03
+  furniture deck, one card each, code + name, opening in the sheet viewer;
+  download card for the original PDF.
+- `cad-plan` renamed SHOP DRAWING and rebuilt as three sheets (plan, theatre
+  elevations, elevations) in the same viewer. The old cad-*.png crops are no
+  longer referenced.
+- Sheet images are pre-encoded WebP (`images/furn/`, `images/sheets/`) and are
+  marked `"raw": 1` in project.json so build.py copies them byte for byte
+  instead of running them through the photograph pipeline. Thumbs (`*-t.webp`)
+  are lazy-loaded; full sheets load only when a study is opened.
+- `verify/furn.js`: phone + desktop run of both sections (card order, download
+  card, sheet viewer fit/zoom/pinch/next, bottom-bar clearance).

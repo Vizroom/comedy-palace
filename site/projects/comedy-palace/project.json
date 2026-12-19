@@ -1301,56 +1301,318 @@
   },
   {
    "id": "cad-plan",
-   "label": "PLAN",
+   "label": "SHOP DRAWING",
    "fabOrder": 7,
-   "layout": "art",
+   "layout": "sheets",
+   "ratio": "4/3",
    "kicker": "THE SECOND FLOOR",
-   "title": "The plan, drawn",
-   "lead": "The ballroom on one sheet: the seating, the stage, the buffet counters, the VIP room and the terrace.",
-   "note": "The second-floor plan, drawn at 1:100 on an A2 sheet.",
-   "shots": [],
+   "title": "The drawings, as issued",
+   "lead": "The plan and its elevations on three A2 sheets. Open a sheet and zoom into the dimensions.",
+   "note": "Drawn from the ballroom model. The DWG below is the drawing file itself.",
    "groups": [
     {
-     "label": "The whole sheet",
-     "cols": 1,
+     "label": "The sheets",
      "shots": [
       {
-       "file": "images/cad-overview.png",
-       "title": "The second floor, whole",
-       "note": "Ballroom, stage, buffet counters, VIP room and terrace on one sheet."
-      }
-     ]
-    },
-    {
-     "label": "In detail",
-     "cols": 2,
-     "shots": [
-      {
-       "file": "images/cad-11.png",
-       "title": "The west side",
-       "note": "The toilets, the stair, the lift and the VIP room with its lounge."
+       "file": "images/sheets/s01.webp",
+       "raw": 1,
+       "thumb": "images/sheets/s01-t.webp",
+       "code": "01",
+       "title": "The plan",
+       "note": "The second floor: seating, stage, buffet counters, the VIP room and the terrace."
       },
       {
-       "file": "images/cad-12.png",
-       "title": "The back of the hall",
-       "note": "Rows R14 to R18, drawn seat by seat."
+       "file": "images/sheets/s02.webp",
+       "raw": 1,
+       "thumb": "images/sheets/s02-t.webp",
+       "code": "02",
+       "title": "Theatre elevations",
+       "note": "The longitudinal section through the auditorium wall, with the chair and table details and the material legend."
       },
       {
-       "file": "images/cad-21.png",
-       "title": "The stage and the front rows",
-       "note": "The stage apron, the brass handrails and the front tables."
-      },
-      {
-       "file": "images/cad-22.png",
-       "title": "The buffet and the terrace",
-       "note": "The four counters, the terrace planters and the round feature."
+       "file": "images/sheets/s03.webp",
+       "raw": 1,
+       "thumb": "images/sheets/s03-t.webp",
+       "code": "03",
+       "title": "Elevations",
+       "note": "Artwork and wardrobe, the vanity and lounge elevations, and the partition notes."
       }
      ]
     }
    ],
    "download": {
     "file": "files/ballroom-second-floor.dwg",
-    "name": "Ballroom second floor joud 2.dwg"
+    "name": "Ballroom second floor joud 2.dwg",
+    "label": "Download the drawing · DWG",
+    "kind": "DWG file"
+   }
+  },
+  {
+   "id": "furniture",
+   "label": "FURNITURE",
+   "fabOrder": 8,
+   "layout": "sheets",
+   "ratio": "16/9",
+   "kicker": "FURNITURE & JOINERY",
+   "title": "Every piece, drawn",
+   "lead": "The R03 furniture set, piece by piece: each study carries its code, its sizes and its elevations. Tap one to read the dimensions.",
+   "note": "Dimensioned design studies. Verify sizes, clearances and fixings against the model before fabrication.",
+   "groups": [
+    {
+     "label": "AUDITORIUM",
+     "shots": [
+      {
+       "file": "images/furn/f01.webp",
+       "raw": 1,
+       "thumb": "images/furn/f01-t.webp",
+       "code": "A01",
+       "title": "VIP tub chair",
+       "note": "Qty 24 · 820 × 800 × 780 mm"
+      },
+      {
+       "file": "images/furn/f02.webp",
+       "raw": 1,
+       "thumb": "images/furn/f02-t.webp",
+       "code": "A02",
+       "title": "VIP drinks table",
+       "note": "Qty 6 · 650 × 650 × 520 mm"
+      },
+      {
+       "file": "images/furn/f03.webp",
+       "raw": 1,
+       "thumb": "images/furn/f03-t.webp",
+       "code": "A03",
+       "title": "Theatre recliners",
+       "note": "Qty 39 · 900 × 900 × 900 mm closed · 1650 mm fully reclined"
+      },
+      {
+       "file": "images/furn/f04.webp",
+       "raw": 1,
+       "thumb": "images/furn/f04-t.webp",
+       "code": "A04",
+       "title": "Fixed auditorium seat",
+       "note": "Qty 300 · 560 × 665 × 950 mm · arm-centre pitch × depth × height"
+      },
+      {
+       "file": "images/furn/f05.webp",
+       "raw": 1,
+       "thumb": "images/furn/f05-t.webp",
+       "code": "A05",
+       "title": "Performer’s stool",
+       "note": "Qty 2 · 440 × 440 × 750 mm · seat Ø340"
+      }
+     ]
+    },
+    {
+     "label": "LOUNGE",
+     "shots": [
+      {
+       "file": "images/furn/f06.webp",
+       "raw": 1,
+       "thumb": "images/furn/f06-t.webp",
+       "code": "L02",
+       "title": "Modular sofa",
+       "note": "Qty 1 · 2880 × 1050 × 795 mm"
+      },
+      {
+       "file": "images/furn/f07.webp",
+       "raw": 1,
+       "thumb": "images/furn/f07-t.webp",
+       "code": "L03",
+       "title": "Reclining armchair",
+       "note": "Qty 3 · 930 × 980 × 1010 mm"
+      },
+      {
+       "file": "images/furn/f08.webp",
+       "raw": 1,
+       "thumb": "images/furn/f08-t.webp",
+       "code": "L04",
+       "title": "Low stone table",
+       "note": "Qty 1 · 850 × 850 × 360 mm"
+      },
+      {
+       "file": "images/furn/f09.webp",
+       "raw": 1,
+       "thumb": "images/furn/f09-t.webp",
+       "code": "L05",
+       "title": "Drum side table",
+       "note": "Qty 1 · 400 × 400 × 490 mm"
+      },
+      {
+       "file": "images/furn/f10.webp",
+       "raw": 1,
+       "thumb": "images/furn/f10-t.webp",
+       "code": "L06",
+       "title": "Pedestal lamp table",
+       "note": "Qty 2 · 500 × 500 × 540 mm"
+      },
+      {
+       "file": "images/furn/f11.webp",
+       "raw": 1,
+       "thumb": "images/furn/f11-t.webp",
+       "code": "L09",
+       "title": "Media console",
+       "note": "Qty 1 · 2500 × 420 × 330 mm"
+      }
+     ]
+    },
+    {
+     "label": "DRESSING ROOM",
+     "shots": [
+      {
+       "file": "images/furn/f12.webp",
+       "raw": 1,
+       "thumb": "images/furn/f12-t.webp",
+       "code": "L08",
+       "title": "Vanity chair",
+       "note": "Qty 1 · 760 × 620 × 735 mm"
+      },
+      {
+       "file": "images/furn/f13.webp",
+       "raw": 1,
+       "thumb": "images/furn/f13-t.webp",
+       "code": "L09",
+       "title": "Dressing bench",
+       "note": "Qty 1 · 1500 × 520 × 450 mm"
+      },
+      {
+       "file": "images/furn/f14.webp",
+       "raw": 1,
+       "thumb": "images/furn/f14-t.webp",
+       "code": "D01",
+       "title": "Floating vanity",
+       "note": "Qty 1 · 1600 × 500 × 780 mm"
+      },
+      {
+       "file": "images/furn/f15.webp",
+       "raw": 1,
+       "thumb": "images/furn/f15-t.webp",
+       "code": "D02",
+       "title": "Open wardrobe",
+       "note": "Qty 1 · 2400 × 620 × 2500 mm"
+      },
+      {
+       "file": "images/furn/f16.webp",
+       "raw": 1,
+       "thumb": "images/furn/f16-t.webp",
+       "code": "D03",
+       "title": "Display plinth",
+       "note": "Qty 1 · 360 × 360 × 730 mm"
+      }
+     ]
+    },
+    {
+     "label": "CAFÉ",
+     "shots": [
+      {
+       "file": "images/furn/f17.webp",
+       "raw": 1,
+       "thumb": "images/furn/f17-t.webp",
+       "code": "C01",
+       "title": "Café dining chair",
+       "note": "Qty 1 · 480 × 535 × 825 mm"
+      },
+      {
+       "file": "images/furn/f18.webp",
+       "raw": 1,
+       "thumb": "images/furn/f18-t.webp",
+       "code": "C02",
+       "title": "Café lounge chair",
+       "note": "Qty 3 · 560 × 575 × 790 mm"
+      },
+      {
+       "file": "images/furn/f19.webp",
+       "raw": 1,
+       "thumb": "images/furn/f19-t.webp",
+       "code": "C03",
+       "title": "Round café table",
+       "note": "Qty 9 · 600 × 600 × 750 mm · top Ø600"
+      },
+      {
+       "file": "images/furn/f20.webp",
+       "raw": 1,
+       "thumb": "images/furn/f20-t.webp",
+       "code": "C04",
+       "title": "Window table",
+       "note": "Qty 2 · 800 × 600 × 750 mm"
+      },
+      {
+       "file": "images/furn/f21.webp",
+       "raw": 1,
+       "thumb": "images/furn/f21-t.webp",
+       "code": "C05",
+       "title": "Window banquette",
+       "note": "Qty 2 · A 1260 × 510 × 860 mm · B 1710 × 1290 × 860 mm"
+      },
+      {
+       "file": "images/furn/f22.webp",
+       "raw": 1,
+       "thumb": "images/furn/f22-t.webp",
+       "code": "C06",
+       "title": "Bar stool",
+       "note": "Qty 4 · 450 × 490 × 990 mm"
+      },
+      {
+       "file": "images/furn/f23.webp",
+       "raw": 1,
+       "thumb": "images/furn/f23-t.webp",
+       "code": "C07",
+       "title": "Planter banquette",
+       "note": "Qty 2 · A 1550 × 1530 × 1080 mm · B 1520 × 1530 × 1080 mm"
+      },
+      {
+       "file": "images/furn/f24.webp",
+       "raw": 1,
+       "thumb": "images/furn/f24-t.webp",
+       "code": "C08",
+       "title": "Display island",
+       "note": "Qty 1 · 4100 × 5020 × 1250 mm · planter Ø2450"
+      },
+      {
+       "file": "images/furn/f25.webp",
+       "raw": 1,
+       "thumb": "images/furn/f25-t.webp",
+       "code": "C09",
+       "title": "Service counters",
+       "note": "Qty 4 · 900 × 900 mm section · lengths 4730 / 4720 / 4060 / 5080 mm"
+      },
+      {
+       "file": "images/furn/f26.webp",
+       "raw": 1,
+       "thumb": "images/furn/f26-t.webp",
+       "code": "C10",
+       "title": "Pastry display case",
+       "note": "Qty 1 · 1200 × 550 × 400 mm"
+      },
+      {
+       "file": "images/furn/f27.webp",
+       "raw": 1,
+       "thumb": "images/furn/f27-t.webp",
+       "code": "C11",
+       "title": "Bakery shelving",
+       "note": "Qty 2 · 1200 × 400 × 1500 mm"
+      }
+     ]
+    },
+    {
+     "label": "WASHROOM",
+     "shots": [
+      {
+       "file": "images/furn/f28.webp",
+       "raw": 1,
+       "thumb": "images/furn/f28-t.webp",
+       "code": "W01",
+       "title": "Washroom vanity",
+       "note": "Qty 8 · 3600 × 600 × 850 mm · basin Ø420"
+      }
+     ]
+    }
+   ],
+   "download": {
+    "file": "files/Diverso Comedy Palace Furniture R03.pdf",
+    "name": "Diverso Comedy Palace Furniture R03.pdf",
+    "label": "Download the set · PDF",
+    "kind": "PDF file"
    }
   }
  ]

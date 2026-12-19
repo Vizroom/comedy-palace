@@ -210,12 +210,17 @@ def main():
     def p(rel):
         return os.path.join(root, rel)
 
-    def asset(rel):
+    def asset(rel, raw=False):
         if not rel:
             return ''
         path = p(rel)
         if not os.path.exists(path):
             sys.exit('missing file: %s (from %s)' % (rel, os.path.basename(proj_path)))
+        # raw files are already encoded for the web (drawing sheets): copy them
+        # byte for byte instead of putting them through the photograph pipeline.
+        if raw and ASSETS_DIR:
+            with open(path, 'rb') as fh:
+                return write_asset(fh.read(), path)
         return data_uri(path)
 
     title = cfg.get('title') or 'Project name'
@@ -271,9 +276,11 @@ def main():
     rooms = []
     for room in (cfg.get('rooms') or []):
         r = {k: v for k, v in room.items() if k != 'shots'}
-        r['shots'] = [dict({'src': asset(s['file']) if s.get('file') else '',
+        r['shots'] = [dict({'src': asset(s['file'], s.get('raw')) if s.get('file') else '',
                             'title': s.get('title', ''), 'note': s.get('note', '')},
-                           **({'ref': s['ref']} if s.get('ref') is not None else {}))
+                           **({'ref': s['ref']} if s.get('ref') is not None else {}),
+                           **({'code': s['code']} if s.get('code') else {}),
+                           **({'thumb': asset(s['thumb'], True)} if s.get('thumb') else {}))
                       for s in (room.get('shots') or [])]
         dl = room.get('download') or {}
         if dl.get('file'):
@@ -289,6 +296,9 @@ def main():
                     'mime': 'application/octet-stream',
                     'url': write_asset(dblob, dpath),
                 }
+                for k in ('label', 'kind'):
+                    if dl.get(k):
+                        r['download'][k] = dl[k]
             else:
                 r['download'] = {
                     'name': dl.get('name') or os.path.basename(dpath),
@@ -296,13 +306,18 @@ def main():
                     'mime': 'application/octet-stream',
                     'b64': base64.b64encode(dblob).decode('ascii'),
                 }
+                for k in ('label', 'kind'):
+                    if dl.get(k):
+                        r['download'][k] = dl[k]
         if room.get('groups'):
             r['groups'] = [{
                 'label': gr.get('label', ''),
                 'cols': gr.get('cols', 3),
-                'shots': [dict({'src': asset(s['file']) if s.get('file') else '',
+                'shots': [dict({'src': asset(s['file'], s.get('raw')) if s.get('file') else '',
                                 'title': s.get('title', ''), 'note': s.get('note', '')},
-                               **({'ref': s['ref']} if s.get('ref') is not None else {}))
+                               **({'ref': s['ref']} if s.get('ref') is not None else {}),
+                               **({'code': s['code']} if s.get('code') else {}),
+                               **({'thumb': asset(s['thumb'], True)} if s.get('thumb') else {}))
                           for s in (gr.get('shots') or [])],
             } for gr in room['groups']]
         rooms.append(r)
