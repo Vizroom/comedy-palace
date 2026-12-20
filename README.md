@@ -35,6 +35,7 @@ The scripts in verify/ drive a real Chrome through puppeteer-core. Install once:
 
 Serve a build (python3 -m http.server 8898 in the build directory) and run, for example:
 
+    node verify/ring.js "http://127.0.0.1:8898/"    # REQUIRED before publishing
     node verify/verify.js "http://127.0.0.1:8898/" 390 v390
     node verify/bar.js                 # bar contents, three taps, room list, analysis panel
     node verify/snap.js                # snap centring after drags and arrows
@@ -44,11 +45,20 @@ Serve a build (python3 -m http.server 8898 in the build directory) and run, for 
 verify/verify.js prints page scrollWidth against the viewport, any image crossing an
 edge, the brand mockup rect, and which hero file the phone actually chose.
 
+### The ring check is a gate, not a report
+
+`node verify/ring.js <url> [outdir]` exits non-zero (and prints `RING CHECK FAILED`
+with the reason) when the "Spin the room" carousel does not show its frames: at
+1440x900 or 390x844 the front frame must be laid out at a readable size, painted,
+with its image decoded, and tapping it must open the lightbox with an image.
+Run it on the built output against a local server before every publish, and after
+deploying run it again against the live URL. Do not publish on a non-zero exit.
+
 ## State as of the last handover
 
-- Live: https://vizroom.github.io/comedy-palace/ , main HEAD c981989.
-- index.html sha256 ec21db01c4dbbbd6abdd29482cfd4f144eb6ce4f9a211037bb43716e7e7db048
-- DWG byte-exact: 2,566,560 B, sha256 99589e15e7be377423a917d50d4f124cb1dae3bc676d54ec17329ca7cc137019
+- Live: https://vizroom.github.io/comedy-palace/ , main HEAD 4c941ea.
+- index.html sha256 c3c506555b74d5f0322b4fc887f44747e914e56bf4537ba69111a178e05764f2
+- DWG byte-exact: 4,362,193 B, sha256 ca0b8e2382d0cbb12f5bd8bf8eb047413f0bdc983dc7a6c15ed0c5134223e86e
 - bed.mp3 byte-exact: 2,411,843 B, sha256 dcddc0b956fe4b72dd5d7d24806bb896c73c0d18a0266b944ffb9c9007873894
 - Phone (390x844, throttled Slow 4G): first screen ~600 KB, full walk ~2.74 MB.
 - Not included here: comedy-palace-offline.html, the 35 MB single-file build this
@@ -75,7 +85,21 @@ edge, the brand mockup rect, and which hero file the phone actually chose.
   pages. `images/sheets/s01..s03.webp` and their thumbs are now rendered at 200dpi, rotated 90
   degrees counter-clockwise, and cropped to the sheet frame (logo and border kept, page margin
   dropped). Aspect is about 1.37:1.
-- WARNING: the live site also carries a load-reliability change (blurred hero placeholder, image
-  retries, loading pill, lighter logo) that was built outside this source tree. It is NOT in
-  `site/template.html`. A rebuild from these sources drops it, so merge that change into the
-  template before publishing a fresh build.
+- RESOLVED: the load-reliability change (inline blurred hero placeholder, per-frame placeholders,
+  image retries with backoff and reconnect, loading pill, script-failure reload, lighter logo) is
+  now part of this source tree (commit 664d7fe: `site/template.html` + `site/build.py`). A rebuild
+  from these sources reproduces it byte for byte, so there is nothing left to merge by hand.
+  `verify/load.js` re-checks the behaviour on any build.
+
+## 2026-12-20: desktop "Spin the room" ring showed no frames
+
+- Symptom: on a desktop browser the carousel area held only the arrows, the auto-rotate pill and
+  the caption; the frames were a ~70x89px speck and their images never loaded.
+- Cause: the desktop branch of `render()` cleared each frame's own transform (`f.style.transform=''`).
+  Frames are created on a cylinder (`rotateY(i*step) translateZ(radius)`) while the ring itself is
+  moved back by `translateZ(-radius)`; clearing the frame transform removes the +radius that
+  cancels it, so the whole ring lands `radius` behind the perspective plane (3677px against a
+  1500px perspective). Introduced in c981989 when `render()` was rewritten for the phone.
+- Fix: the desktop branch no longer touches the frame transform (as in 5164e4c and earlier).
+- Gate: `verify/ring.js` now fails the build if the frames do not visibly load or the lightbox does
+  not open at 1440x900 and 390x844. Run it before every publish.
