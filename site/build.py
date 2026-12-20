@@ -178,6 +178,51 @@ def data_uri(path):
     return 'data:%s;base64,%s' % (mime, base64.b64encode(blob).decode('ascii'))
 
 
+def lqip_uri(path):
+    """A tiny blurred stand-in for a photograph, inlined in the html.
+
+    A couple of hundred bytes that put the room on screen before the real
+    image arrives, so a weak connection sees the scene instead of black.
+    """
+    try:
+        import io
+        from PIL import Image, ImageFilter
+        im = Image.open(path).convert('RGB')
+        w, h = im.size
+        tw = 48
+        im = im.resize((tw, max(1, round(h * tw / float(w)))), Image.LANCZOS)
+        im = im.filter(ImageFilter.GaussianBlur(1.2))
+        out = io.BytesIO()
+        im.save(out, 'WEBP', quality=45, method=6)
+        return 'data:image/webp;base64,' + base64.b64encode(out.getvalue()).decode('ascii')
+    except Exception as e:
+        sys.stderr.write('lqip skipped for %s (%s)\n' % (path, e))
+        return ''
+
+
+def logo_asset(rel):
+    """Logos are flat marks: a lossy webp at high quality is a fraction of the
+    lossless file and looks the same at the sizes we draw them."""
+    if not rel:
+        return ''
+    path = rel
+    try:
+        import io
+        from PIL import Image
+        with open(path, 'rb') as fh:
+            blob = fh.read()
+        im = Image.open(io.BytesIO(blob))
+        out = io.BytesIO()
+        im.save(out, 'WEBP', quality=90, method=6)
+        blob = out.getvalue()
+    except Exception as e:
+        sys.stderr.write('logo encode skipped for %s (%s)\n' % (path, e))
+        return data_uri(path)
+    if ASSETS_DIR:
+        return write_asset(blob, os.path.splitext(path)[0] + '.webp')
+    return 'data:image/webp;base64,' + base64.b64encode(blob).decode('ascii')
+
+
 def hex_to_rgb(h):
     h = h.lstrip('#')
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
@@ -226,21 +271,28 @@ def main():
     title = cfg.get('title') or 'Project name'
 
     # shots -------------------------------------------------------------
+    walk = cfg.get('walk') or [s.get('id') or 's%02d' % (i + 1)
+                               for i, s in enumerate(cfg.get('shots', []))]
+
     shots = []
     for i, s in enumerate(cfg.get('shots', [])):
-        shots.append({
-            'id': s.get('id') or 's%02d' % (i + 1),
+        sid = s.get('id') or 's%02d' % (i + 1)
+        item = {
+            'id': sid,
             'src': asset(s['file']),
             'title': s.get('title', ''),
             'note': s.get('note', ''),
             'zone': s.get('zone', 'Main'),
             'rank': s.get('rank', i + 1),
             'home': s.get('home', 1),
-        })
+        }
+        # the walk frames are the first thing anyone sees: each gets a tiny
+        # blurred stand-in so the room shows before the photograph arrives.
+        if sid in walk:
+            item['lqip'] = lqip_uri(p(s['file']))
+        shots.append(item)
     if not shots:
         sys.exit('project.json has no shots')
-
-    walk = cfg.get('walk') or [s['id'] for s in shots]
 
     aux = {k: asset(v) for k, v in (cfg.get('aux') or {}).items()}
 
@@ -329,13 +381,13 @@ def main():
 
     cp = {
         'title': title,
-        'logo': {k: asset(logo.get(k)) for k in ('nav', 'hero', 'footer') if logo.get(k)},
+        'logo': {k: logo_asset(p(logo.get(k))) for k in ('nav', 'hero', 'footer') if logo.get(k)},
         'credit': {
             'show': bool(credit.get('show')),
             'label': credit.get('label', 'Designed by'),
             'footLabel': credit.get('footLabel', credit.get('label', 'Designed by')),
             'alt': credit.get('alt', ''),
-            'logo': asset(credit.get('logo')) if credit.get('show') and credit.get('logo') else '',
+            'logo': logo_asset(p(credit.get('logo'))) if credit.get('show') and credit.get('logo') else '',
         },
         'text': text,
         'shots': shots,
@@ -359,6 +411,9 @@ def main():
     boot_line = text.get('heroNote') or 'Scroll to walk in'
     html = html.replace('__CP_BOOT_LOGO__', boot_logo).replace('__CP_BOOT_LINE__', boot_line)
     html = apply_colours(html, cfg.get('colours') or {})
+
+    hero_lqip = next((s.get('lqip') for s in shots if s.get('lqip')), '')
+    html = html.replace('__CP_LQIP__', hero_lqip)
 
     cp_json = json.dumps(cp, ensure_ascii=False)
     if _WIDTH_MAP:
