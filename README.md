@@ -68,3 +68,14 @@ edge, the brand mockup rect, and which hero file the phone actually chose.
   are lazy-loaded; full sheets load only when a study is opened.
 - `verify/furn.js`: phone + desktop run of both sections (card order, download
   card, sheet viewer fit/zoom/pinch/next, bottom-bar clearance).
+
+## 2026-12-20: shop drawing sheets upright
+
+- The three A2 sheets (pLAN, tHEATER ELEVATIONS, ELEVATIONS) are drawn landscape inside portrait
+  pages. `images/sheets/s01..s03.webp` and their thumbs are now rendered at 200dpi, rotated 90
+  degrees counter-clockwise, and cropped to the sheet frame (logo and border kept, page margin
+  dropped). Aspect is about 1.37:1.
+- WARNING: the live site also carries a load-reliability change (blurred hero placeholder, image
+  retries, loading pill, lighter logo) that was built outside this source tree. It is NOT in
+  `site/template.html`. A rebuild from these sources drops it, so merge that change into the
+  template before publishing a fresh build.
