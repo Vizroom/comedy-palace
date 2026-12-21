@@ -1,0 +1,13 @@
+const puppeteer=require('puppeteer-core');const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage','--hide-scrollbars']});
+const p=await b.newPage();await p.setViewport({width:390,height:844,deviceScaleFactor:2,isMobile:true,hasTouch:true});
+await p.goto(process.argv[2],{waitUntil:'networkidle2',timeout:60000});
+await p.evaluate(()=>document.querySelector('.cp-fab-toggle').click());await sleep(500);
+await p.evaluate(()=>{[...document.querySelectorAll('.cp-room-fab')].find(x=>x.textContent.trim().toUpperCase().includes('SHOP DRAWING')).click()});
+await p.waitForFunction(()=>document.querySelector('.an-ov.open .cp-room'),{timeout:8000});await sleep(1200);
+await p.evaluate(()=>{[...document.querySelectorAll('.an-ov.open .an-panel .cp-tilt')][2].click()});
+await sleep(2500);
+const st=await p.evaluate(()=>{const t=document.querySelector('.cp-sheet-top');const img=document.querySelector('.cp-sheet img');return {title:t?t.innerText.replace(/\n+/g,' / '):null, nat:img?img.naturalWidth+'x'+img.naturalHeight:null}});
+console.log(JSON.stringify(st));
+await p.screenshot({path:'/downloads/live-ceiling-phone.png'});
+await b.close();})();

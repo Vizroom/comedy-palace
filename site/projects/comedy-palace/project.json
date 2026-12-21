@@ -617,13 +617,85 @@
    "rank": 8
   },
   {
+   "file": "images/art-tiger.jpg",
+   "id": "879e59bc",
+   "title": "The Bengal tiger",
+   "note": "In profile against the gold halo, fronds either side.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 1
+  },
+  {
+   "file": "images/art-panther.jpg",
+   "id": "a82e8c97",
+   "title": "The black panther",
+   "note": "Eyes forward, gold fans opening behind.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 2
+  },
+  {
+   "file": "images/art-monkey-mic.jpg",
+   "id": "5659e83c",
+   "title": "Monkey at the mic",
+   "note": "The monkey on a vintage microphone, mid-set.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 3
+  },
+  {
+   "file": "images/art-monkey-thinker.jpg",
+   "id": "34a658b3",
+   "title": "The thinking monkey",
+   "note": "Hand to chin, gold halo behind.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 4
+  },
+  {
+   "file": "images/art-crane.jpg",
+   "id": "a3d2532b",
+   "title": "The crane",
+   "note": "The crowned crane, crest fanned out.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 5
+  },
+  {
+   "file": "images/art-monkey-profile.jpg",
+   "id": "2e3915b5",
+   "title": "Monkey in profile",
+   "note": "Looking past the gold arch.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 6
+  },
+  {
+   "file": "images/art-laughing-1.jpg",
+   "id": "633371a9",
+   "title": "The laughing monkey",
+   "note": "Head back, gold rays around it.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 7
+  },
+  {
+   "file": "images/art-laughing-2.jpg",
+   "id": "cd2baf26",
+   "title": "The laughing monkey, second",
+   "note": "The same laugh, framed a little wider.",
+   "home": 0,
+   "zone": "ART WORK",
+   "rank": 8
+  },
+  {
    "file": "images/artset-01.jpg",
    "id": "75689bf3",
    "title": "Samir Ghanem",
    "note": "A microphone and a round of applause either side of the portrait.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 1
+   "rank": 9
   },
   {
    "file": "images/artset-02.jpg",
@@ -632,7 +704,7 @@
    "note": "A film camera and a reel of film in gold line.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 2
+   "rank": 10
   },
   {
    "file": "images/artset-03.jpg",
@@ -641,7 +713,7 @@
    "note": "A drawn-back curtain and a stage spotlight.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 3
+   "rank": 11
   },
   {
    "file": "images/artset-04.jpg",
@@ -650,7 +722,7 @@
    "note": "A television set and his teddy bear.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 4
+   "rank": 12
   },
   {
    "file": "images/artset-05.jpg",
@@ -659,7 +731,7 @@
    "note": "The comic and tragic masks on a gold ribbon.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 5
+   "rank": 13
   },
   {
    "file": "images/artset-06.jpg",
@@ -668,7 +740,7 @@
    "note": "A folding fan and a feathered hat.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 6
+   "rank": 14
   },
   {
    "file": "images/artset-07.jpg",
@@ -677,7 +749,7 @@
    "note": "A lit bulb on one side, a question mark on the other.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 7
+   "rank": 15
   },
   {
    "file": "images/artset-08.jpg",
@@ -686,7 +758,7 @@
    "note": "A perfume bottle and a hand mirror.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 8
+   "rank": 16
   },
   {
    "file": "images/artset-09.jpg",
@@ -695,7 +767,7 @@
    "note": "A rotary telephone and a service bell.",
    "home": 0,
    "zone": "ART WORK",
-   "rank": 9
+   "rank": 17
   }
  ],
  "walk": [
@@ -888,14 +960,14 @@
    "label": "ART WORK",
    "kicker": "The house artwork",
    "title": "Comedy Palace in gold",
-   "lead": "The house collection: the portraits and their gold line-work, burgundy, teal and gold, drawn for the Palace walls.",
-   "note": "Nine sets: a centre panel with its left and right panels.",
+   "lead": "The house collection: the Art Deco animals, then the new portraits and their gold line-work, in burgundy, teal and gold.",
+   "note": "Eight pieces from the house collection, then nine new sets of three panels.",
    "layout": "art",
    "shots": [],
    "groups": [
     {
-     "label": "The sets",
-     "cols": 3,
+     "label": "The animals",
+     "cols": 2,
      "shots": [
       {
        "ref": 71
@@ -920,9 +992,39 @@
       },
       {
        "ref": 78
-      },
+      }
+     ]
+    },
+    {
+     "label": "The sets",
+     "cols": 3,
+     "shots": [
       {
        "ref": 79
+      },
+      {
+       "ref": 80
+      },
+      {
+       "ref": 81
+      },
+      {
+       "ref": 82
+      },
+      {
+       "ref": 83
+      },
+      {
+       "ref": 84
+      },
+      {
+       "ref": 85
+      },
+      {
+       "ref": 86
+      },
+      {
+       "ref": 87
       }
      ]
     }
