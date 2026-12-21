@@ -233,300 +233,324 @@
    "rank": 23
   },
   {
-   "file": "images/buf-01.jpg",
-   "id": "6f28d821",
+   "file": "images/bufr-01.jpg",
+   "id": "90cc2c55",
    "title": "The café, wide",
    "note": "The whole floor in daylight: the counters, the neon and the sign.",
    "zone": "BUFFET",
    "rank": 1
   },
   {
-   "file": "images/buf-02.jpg",
-   "id": "42220445",
+   "file": "images/bufr-02.jpg",
+   "id": "59b86bbb",
    "title": "The café in use",
    "note": "The same view with the room full and the windows at night.",
    "zone": "BUFFET",
    "rank": 2
   },
   {
-   "file": "images/buf-03.jpg",
-   "id": "c82199f9",
-   "title": "The counters under the red tile",
-   "note": "Stainless curves, the monkey mural behind, bottles on the shelf.",
+   "file": "images/bufr-03.jpg",
+   "id": "55a2ba27",
+   "title": "The café from the front",
+   "note": "The round counter under the neon script, the windows along the far wall.",
    "zone": "BUFFET",
    "rank": 3
   },
   {
-   "file": "images/buf-04.jpg",
-   "id": "13865ead",
-   "title": "The Comedy Palace sign",
-   "note": "The sign on burgundy, the counter turning round the room.",
+   "file": "images/bufr-04.jpg",
+   "id": "e7014dfa",
+   "title": "The counter in company",
+   "note": "The same view with guests at the high tables.",
    "zone": "BUFFET",
    "rank": 4
   },
   {
-   "file": "images/buf-05.jpg",
-   "id": "5ccc26d8",
-   "title": "The sign, with guests",
-   "note": "The same corner with people at the counter.",
+   "file": "images/bufr-05.jpg",
+   "id": "03447143",
+   "title": "The counters under the red tile",
+   "note": "Stainless curves, the bread case and the bottles on the shelf.",
    "zone": "BUFFET",
    "rank": 5
   },
   {
-   "file": "images/buf-06.jpg",
-   "id": "e17f1191",
-   "title": "The bakery counter",
-   "note": "Bread and pastry in the case, the coffee machine to the left.",
+   "file": "images/bufr-06.jpg",
+   "id": "889b5794",
+   "title": "At the bakery counter",
+   "note": "A guest ordering, the café opening out behind.",
    "zone": "BUFFET",
    "rank": 6
   },
   {
-   "file": "images/buf-07.jpg",
-   "id": "1ea0980e",
-   "title": "The bakery shelves",
-   "note": "Cakes behind the glass, the drinks fridge along the counter.",
+   "file": "images/bufr-07.jpg",
+   "id": "f7d2e133",
+   "title": "The painted wall",
+   "note": "Mr Bean and Adel Imam in gold frames, the tree between them.",
    "zone": "BUFFET",
    "rank": 7
   },
   {
-   "file": "images/buf-08.jpg",
-   "id": "b04e5b60",
-   "title": "Round the curve",
-   "note": "The counter turning into the room, the mural at its edge.",
+   "file": "images/bufr-08.jpg",
+   "id": "6618d5fa",
+   "title": "The painted wall in use",
+   "note": "Guests at the counter beneath the portraits.",
    "zone": "BUFFET",
    "rank": 8
   },
   {
-   "file": "images/buf-09.jpg",
-   "id": "d10172b6",
-   "title": "The flapper on the wall",
-   "note": "The painted flapper beside the counter, the sign opposite.",
+   "file": "images/bufr-09.jpg",
+   "id": "c454b801",
+   "title": "From above, in daylight",
+   "note": "The bakery counter and the seating in afternoon light.",
    "zone": "BUFFET",
    "rank": 9
   },
   {
-   "file": "images/buf-10.jpg",
-   "id": "c8f7f628",
-   "title": "The monkey on the wall",
-   "note": "The monkey behind the counter, the room full at night.",
+   "file": "images/bufr-10.jpg",
+   "id": "07b3dd44",
+   "title": "From above, in use",
+   "note": "The same floor with every table taken.",
    "zone": "BUFFET",
    "rank": 10
   },
   {
-   "file": "images/buf-11.jpg",
-   "id": "51dc86ac",
-   "title": "From above, at night",
-   "note": "Tables and booths, the city through the window wall.",
+   "file": "images/bufr-11.jpg",
+   "id": "43ea79c8",
+   "title": "Two at the table",
+   "note": "Laughing over drinks in the window seats.",
    "zone": "BUFFET",
    "rank": 11
   },
   {
-   "file": "images/buf-12.jpg",
-   "id": "fbe34280",
-   "title": "From above, in daylight",
-   "note": "The bakery counter and the seating in afternoon light.",
+   "file": "images/bufr-12.jpg",
+   "id": "bd51f97b",
+   "title": "At the machine",
+   "note": "The barista steaming milk at the espresso bar.",
    "zone": "BUFFET",
    "rank": 12
   },
   {
-   "file": "images/buf-13.jpg",
-   "id": "ddc62795",
-   "title": "Two at the table",
-   "note": "Laughing over tea in the window seats.",
+   "file": "images/bufr-13.jpg",
+   "id": "e4d20017",
+   "title": "Over coffee",
+   "note": "A couple laughing at the counter.",
    "zone": "BUFFET",
    "rank": 13
   },
   {
-   "file": "images/buf-14.jpg",
-   "id": "5ae1b828",
-   "title": "At the machine",
-   "note": "The barista steaming milk at the espresso bar.",
+   "file": "images/bufr-14.jpg",
+   "id": "dedd3c30",
+   "title": "Popcorn and tea",
+   "note": "A family on the banquette, the room behind.",
    "zone": "BUFFET",
    "rank": 14
   },
   {
-   "file": "images/buf-15.jpg",
-   "id": "7fc73118",
-   "title": "At the counter",
-   "note": "A laugh over popcorn at the curved counter.",
-   "zone": "BUFFET",
-   "rank": 15
-  },
-  {
-   "file": "images/buf-16.jpg",
-   "id": "59b74401",
-   "title": "On the sofa",
-   "note": "Popcorn and tea on the banquette, the room behind.",
-   "zone": "BUFFET",
-   "rank": 16
-  },
-  {
-   "file": "images/vip-01.jpg",
-   "id": "d2ae9c5f",
-   "title": "The screen wall, straight on",
-   "note": "Brass arch frame, velvet scallops and the screen, seen from the lounge floor.",
+   "file": "images/vipr-01.jpg",
+   "id": "ce9f4e52",
+   "title": "The lounge in company",
+   "note": "Guests along the sofa wall, the terrace curtain behind.",
    "zone": "VIP room",
    "rank": 1
   },
   {
-   "file": "images/vip-02.jpg",
-   "id": "9647bdcf",
-   "title": "The screen wall from the lounge",
-   "note": "The gold arch screen, the fluted plinth and the neon mark over the screen.",
+   "file": "images/vipr-02.jpg",
+   "id": "5d159407",
+   "title": "The lounge, at rest",
+   "note": "The same corner empty, the star ceiling overhead.",
    "zone": "VIP room",
    "rank": 2
   },
   {
-   "file": "images/vip-03.jpg",
-   "id": "11daa811",
-   "title": "Watching the show",
-   "note": "The screen carrying the stage, with the corner sofa in use.",
+   "file": "images/vipr-03.jpg",
+   "id": "5478e706",
+   "title": "The screen wall from the lounge",
+   "note": "The gold arch, the neon mark and the room in use.",
    "zone": "VIP room",
    "rank": 3
   },
   {
-   "file": "images/vip-04.jpg",
-   "id": "430deb1e",
-   "title": "From the sofa side",
-   "note": "The long sofa under the duck murals, looking back at the screen wall.",
+   "file": "images/vipr-04.jpg",
+   "id": "e638ebfa",
+   "title": "Toward the marble doors",
+   "note": "The screen wall and the arched doors beyond it.",
    "zone": "VIP room",
    "rank": 4
   },
   {
-   "file": "images/vip-05.jpg",
-   "id": "061e827b",
-   "title": "The room in company",
-   "note": "Guests on the corner sofa and along the shelving wall.",
+   "file": "images/vipr-05.jpg",
+   "id": "eec25d0a",
+   "title": "Watching the show",
+   "note": "The corner sofa facing the screen, the room full.",
    "zone": "VIP room",
    "rank": 5
   },
   {
-   "file": "images/vip-06.jpg",
-   "id": "eebe7ba4",
-   "title": "The lounge, at rest",
-   "note": "Recliners, side tables and the curved sofa under the star ceiling.",
+   "file": "images/vipr-06.jpg",
+   "id": "52b7199d",
+   "title": "From the sofa side",
+   "note": "The shelving wall and the screen from the corner sofa.",
    "zone": "VIP room",
    "rank": 6
   },
   {
-   "file": "images/vip-07.jpg",
-   "id": "0ceab3e9",
-   "title": "Lounge in use",
-   "note": "The same corner with the room full.",
+   "file": "images/vipr-07.jpg",
+   "id": "95d99290",
+   "title": "The room, wide",
+   "note": "Recliners, side tables and the curved sofa under the star ceiling.",
    "zone": "VIP room",
    "rank": 7
   },
   {
-   "file": "images/vip-08.jpg",
-   "id": "85aa73d0",
-   "title": "Toward the marble doors",
-   "note": "The screen wall and the arched marble doors beyond it.",
+   "file": "images/vipr-08.jpg",
+   "id": "7a27c4ec",
+   "title": "The room, wide, in use",
+   "note": "The same view with guests at the tables.",
    "zone": "VIP room",
    "rank": 8
   },
   {
-   "file": "images/vip-09.jpg",
-   "id": "eeb52eea",
-   "title": "Guests at the screen wall",
-   "note": "The corner sofa facing the screen, the shelving wall behind.",
+   "file": "images/vipr-09.jpg",
+   "id": "3973c1c8",
+   "title": "The dressing room",
+   "note": "The lit mirror, the bench and the wardrobe wall.",
    "zone": "VIP room",
    "rank": 9
   },
   {
-   "file": "images/vip-10.jpg",
-   "id": "1759a5f3",
-   "title": "Close on the corner",
-   "note": "A closer look at the corner sofa and the brass screen.",
+   "file": "images/vipr-10.jpg",
+   "id": "de4dd4c7",
+   "title": "By the dressing room doors",
+   "note": "The toilet door, the bench and the mirror beyond.",
    "zone": "VIP room",
    "rank": 10
   },
   {
-   "file": "images/vip-11.jpg",
-   "id": "960fb996",
-   "title": "The dressing room",
-   "note": "The wardrobe wall, the lit mirror and the arch, with the curtain drawn.",
-   "zone": "VIP room",
-   "rank": 11
-  },
-  {
-   "file": "images/vip-12.jpg",
-   "id": "2a39d435",
-   "title": "The duck in the arch",
-   "note": "The same wall with the Palace duck framed in the arch.",
-   "zone": "VIP room",
-   "rank": 12
-  },
-  {
-   "file": "images/toi-01.jpg",
-   "id": "c9b7ebc2",
-   "title": "The Bath wall, wide",
-   "note": "The Bath doors at the centre, arches and posters either side, the star ceiling above.",
+   "file": "images/lobr-01.jpg",
+   "id": "015e56a2",
+   "title": "The corridor wall",
+   "note": "Arched mirrors, burgundy panels and the doors at the end.",
    "zone": "LOBBY",
    "rank": 1
   },
   {
-   "file": "images/toi-02.jpg",
-   "id": "e617ec1b",
-   "title": "The Bath wall, with guests",
-   "note": "The same wall with people crossing to the doors.",
+   "file": "images/lobr-02.jpg",
+   "id": "79a70139",
+   "title": "The Bath wall, wide",
+   "note": "The Bath doors at the centre, arches and posters either side, the star ceiling.",
    "zone": "LOBBY",
    "rank": 2
   },
   {
-   "file": "images/toi-03.jpg",
-   "id": "fb2eb324",
-   "title": "The corridor in",
-   "note": "Burgundy panels, gold arches and the Alaa El Sheikh poster.",
+   "file": "images/lobr-03.jpg",
+   "id": "f3cc2cda",
+   "title": "The duck corridor",
+   "note": "The saxophone duck and the Noha Kato poster along the wall.",
    "zone": "LOBBY",
    "rank": 3
   },
   {
-   "file": "images/toi-04.jpg",
-   "id": "2c5d609c",
-   "title": "The duck corridor",
-   "note": "The saxophone duck and the Hashem El Garhy poster, doors along the right.",
+   "file": "images/lobr-04.jpg",
+   "id": "537f8f08",
+   "title": "The corridor in",
+   "note": "Noha Kato in her arch, the doors beyond.",
    "zone": "LOBBY",
    "rank": 4
   },
   {
-   "file": "images/toi-05.jpg",
-   "id": "88f2d62e",
-   "title": "The duck corridor in use",
-   "note": "The same corridor with guests walking to the doors.",
+   "file": "images/lobr-05.jpg",
+   "id": "92b76e7b",
+   "title": "The Bath wall, with guests",
+   "note": "The same wall with people crossing to the doors.",
    "zone": "LOBBY",
    "rank": 5
   },
   {
-   "file": "images/toi-06.jpg",
-   "id": "5e378d94",
-   "title": "Under the poster",
-   "note": "A guest on his phone beneath the Hashem El Garhy poster.",
+   "file": "images/lobr-06.jpg",
+   "id": "0372829b",
+   "title": "The Bath wall, closer",
+   "note": "The arches and posters with a group gathered at the doors.",
    "zone": "LOBBY",
    "rank": 6
   },
   {
-   "file": "images/toi-07.jpg",
-   "id": "38703472",
-   "title": "Walking in together",
-   "note": "A couple laughing on the way through.",
+   "file": "images/lobr-07.jpg",
+   "id": "5670fe99",
+   "title": "The Alaa El Sheikh corridor",
+   "note": "The poster on the left, the wood doors and the oud mural.",
    "zone": "LOBBY",
    "rank": 7
   },
   {
-   "file": "images/toi-08.jpg",
-   "id": "688e88dd",
-   "title": "Arm in arm",
-   "note": "Two guests passing the door frames.",
+   "file": "images/lobr-08.jpg",
+   "id": "97ac1e65",
+   "title": "The corridor in use",
+   "note": "Guests arriving at the lift, the star ceiling above.",
    "zone": "LOBBY",
    "rank": 8
   },
   {
-   "file": "images/toi-09.jpg",
-   "id": "2d144813",
+   "file": "images/lobr-09.jpg",
+   "id": "bffeb81e",
+   "title": "Three by the curtain",
+   "note": "Guests talking under the gold curtain arch.",
+   "zone": "LOBBY",
+   "rank": 9
+  },
+  {
+   "file": "images/lobr-10.jpg",
+   "id": "47af301c",
+   "title": "By the Noha Kato poster",
+   "note": "Two guests beside the lit poster.",
+   "zone": "LOBBY",
+   "rank": 10
+  },
+  {
+   "file": "images/lobr-11.jpg",
+   "id": "f85c1c8f",
+   "title": "Under the Alaa El Sheikh poster",
+   "note": "A couple on the way through.",
+   "zone": "LOBBY",
+   "rank": 11
+  },
+  {
+   "file": "images/lobr-12.jpg",
+   "id": "aa5e5cb6",
+   "title": "Pointing out the poster",
+   "note": "Laughing beside the Alaa El Sheikh panel.",
+   "zone": "LOBBY",
+   "rank": 12
+  },
+  {
+   "file": "images/lobr-13.jpg",
+   "id": "c2dffa02",
+   "title": "Under the poster",
+   "note": "A guest on his phone beneath the Hashem El Garhy poster.",
+   "zone": "LOBBY",
+   "rank": 13
+  },
+  {
+   "file": "images/lobr-14.jpg",
+   "id": "ca99b21a",
+   "title": "Arm in arm",
+   "note": "Two guests passing the door frames.",
+   "zone": "LOBBY",
+   "rank": 14
+  },
+  {
+   "file": "images/lobr-15.jpg",
+   "id": "ffaa82d2",
+   "title": "Walking in together",
+   "note": "A couple laughing on the way through.",
+   "zone": "LOBBY",
+   "rank": 15
+  },
+  {
+   "file": "images/lobr-16.jpg",
+   "id": "355733f1",
    "title": "By the doors",
    "note": "A laugh beside the doors, the star ceiling above.",
    "zone": "LOBBY",
-   "rank": 9
+   "rank": 16
   },
   {
    "file": "images/toi-10.jpg",
@@ -593,157 +617,85 @@
    "rank": 8
   },
   {
-   "file": "images/art-tiger.jpg",
-   "id": "879e59bc",
-   "title": "The Bengal tiger",
-   "note": "In profile against the gold halo, fronds either side.",
+   "file": "images/artset-01.jpg",
+   "id": "75689bf3",
+   "title": "Samir Ghanem",
+   "note": "A microphone and a round of applause either side of the portrait.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 1,
-   "home": 0
+   "rank": 1
   },
   {
-   "file": "images/art-panther.jpg",
-   "id": "a82e8c97",
-   "title": "The black panther",
-   "note": "Eyes forward, gold fans opening behind.",
+   "file": "images/artset-02.jpg",
+   "id": "ddea8082",
+   "title": "Charlie Chaplin",
+   "note": "A film camera and a reel of film in gold line.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 2,
-   "home": 0
+   "rank": 2
   },
   {
-   "file": "images/art-monkey-mic.jpg",
-   "id": "5659e83c",
-   "title": "Monkey at the mic",
-   "note": "The monkey on a vintage microphone, mid-set.",
+   "file": "images/artset-03.jpg",
+   "id": "f7e333ff",
+   "title": "Adel Imam",
+   "note": "A drawn-back curtain and a stage spotlight.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 3,
-   "home": 0
+   "rank": 3
   },
   {
-   "file": "images/art-monkey-thinker.jpg",
-   "id": "34a658b3",
-   "title": "The thinking monkey",
-   "note": "Hand to chin, gold halo behind.",
+   "file": "images/artset-04.jpg",
+   "id": "9b24a217",
+   "title": "Mr Bean",
+   "note": "A television set and his teddy bear.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 4,
-   "home": 0
+   "rank": 4
   },
   {
-   "file": "images/art-crane.jpg",
-   "id": "a3d2532b",
-   "title": "The crane",
-   "note": "The crowned crane, crest fanned out.",
+   "file": "images/artset-05.jpg",
+   "id": "86b082a9",
+   "title": "Jim Carrey",
+   "note": "The comic and tragic masks on a gold ribbon.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 5,
-   "home": 0
+   "rank": 5
   },
   {
-   "file": "images/art-monkey-profile.jpg",
-   "id": "2e3915b5",
-   "title": "Monkey in profile",
-   "note": "Looking past the gold arch.",
+   "file": "images/artset-06.jpg",
+   "id": "1c5a0646",
+   "title": "Shwikar",
+   "note": "A folding fan and a feathered hat.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 6,
-   "home": 0
+   "rank": 6
   },
   {
-   "file": "images/art-laughing-1.jpg",
-   "id": "633371a9",
-   "title": "The laughing monkey",
-   "note": "Head back, gold rays around it.",
+   "file": "images/artset-07.jpg",
+   "id": "44ba815f",
+   "title": "The idea",
+   "note": "A lit bulb on one side, a question mark on the other.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 7,
-   "home": 0
+   "rank": 7
   },
   {
-   "file": "images/art-laughing-2.jpg",
-   "id": "cd2baf26",
-   "title": "The laughing monkey, second",
-   "note": "The same laugh, framed a little wider.",
+   "file": "images/artset-08.jpg",
+   "id": "35d65ca6",
+   "title": "The mirror",
+   "note": "A perfume bottle and a hand mirror.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 8,
-   "home": 0
+   "rank": 8
   },
   {
-   "file": "images/art-duck-tophat.jpg",
-   "id": "cf8f0261",
-   "title": "Duck in a top hat",
-   "note": "Top hat, monocle and bow tie.",
+   "file": "images/artset-09.jpg",
+   "id": "55dc1f88",
+   "title": "The telephone",
+   "note": "A rotary telephone and a service bell.",
+   "home": 0,
    "zone": "ART WORK",
-   "rank": 9,
-   "home": 0
-  },
-  {
-   "file": "images/art-duck-flapper.jpg",
-   "id": "91526072",
-   "title": "The flapper",
-   "note": "Fan in hand, pearls at the neck.",
-   "zone": "ART WORK",
-   "rank": 10,
-   "home": 0
-  },
-  {
-   "file": "images/art-duck-sax.jpg",
-   "id": "40e7d6a6",
-   "title": "The saxophone",
-   "note": "Notes in the air.",
-   "zone": "ART WORK",
-   "rank": 11,
-   "home": 0
-  },
-  {
-   "file": "images/art-duck-moustache.jpg",
-   "id": "e3594488",
-   "title": "The moustache",
-   "note": "A curled moustache and a cane.",
-   "zone": "ART WORK",
-   "rank": 12,
-   "home": 0
-  },
-  {
-   "file": "images/art-duck-popcorn.jpg",
-   "id": "27b1be42",
-   "title": "The popcorn",
-   "note": "Mid-show, box in hand.",
-   "zone": "ART WORK",
-   "rank": 13,
-   "home": 0
-  },
-  {
-   "file": "images/art-duck-spectacles.jpg",
-   "id": "d04a1f48",
-   "title": "Round spectacles",
-   "note": "Spectacles, pearls and a cloche hat.",
-   "zone": "ART WORK",
-   "rank": 14,
-   "home": 0
-  },
-  {
-   "file": "images/art-duck-sunglasses.jpg",
-   "id": "41b17fcc",
-   "title": "Duck in sunglasses",
-   "note": "Sunglasses and a gold ring behind.",
-   "zone": "ART WORK",
-   "rank": 15,
-   "home": 0
-  },
-  {
-   "file": "images/art-duck-mic.jpg",
-   "id": "535d06ad",
-   "title": "Duck at the mic",
-   "note": "Mid-line, into the microphone.",
-   "zone": "ART WORK",
-   "rank": 16,
-   "home": 0
-  },
-  {
-   "file": "images/art-rabbit.jpg",
-   "id": "d8a3fa66",
-   "title": "The rabbit in the hat",
-   "note": "Ears up out of a gold-banded top hat.",
-   "zone": "ART WORK",
-   "rank": 17,
-   "home": 0
+   "rank": 9
   }
  ],
  "walk": [
@@ -899,6 +851,12 @@
    "note": "Views from the design model. Furniture, finishes and lighting as designed.",
    "shots": [
     {
+     "ref": 37
+    },
+    {
+     "ref": 38
+    },
+    {
      "ref": 39
     },
     {
@@ -921,18 +879,6 @@
     },
     {
      "ref": 46
-    },
-    {
-     "ref": 47
-    },
-    {
-     "ref": 48
-    },
-    {
-     "ref": 49
-    },
-    {
-     "ref": 50
     }
    ],
    "fabOrder": 3
@@ -942,24 +888,15 @@
    "label": "ART WORK",
    "kicker": "The house artwork",
    "title": "Comedy Palace in gold",
-   "lead": "The house collection: Art Deco animals in burgundy, teal and gold, drawn for the Palace walls.",
-   "note": "Seventeen pieces from the house collection.",
+   "lead": "The house collection: the portraits and their gold line-work, burgundy, teal and gold, drawn for the Palace walls.",
+   "note": "Nine sets: a centre panel with its left and right panels.",
    "layout": "art",
    "shots": [],
    "groups": [
     {
-     "label": "The animals",
-     "cols": 2,
+     "label": "The sets",
+     "cols": 3,
      "shots": [
-      {
-       "ref": 68
-      },
-      {
-       "ref": 69
-      },
-      {
-       "ref": 70
-      },
       {
        "ref": 71
       },
@@ -974,13 +911,7 @@
       },
       {
        "ref": 75
-      }
-     ]
-    },
-    {
-     "label": "The ducks",
-     "cols": 3,
-     "shots": [
+      },
       {
        "ref": 76
       },
@@ -992,21 +923,6 @@
       },
       {
        "ref": 79
-      },
-      {
-       "ref": 80
-      },
-      {
-       "ref": 81
-      },
-      {
-       "ref": 82
-      },
-      {
-       "ref": 83
-      },
-      {
-       "ref": 84
       }
      ]
     }
@@ -1019,7 +935,7 @@
    "kicker": "The café and buffet",
    "title": "Coffee, bread and the long counter",
    "lead": "The café floor: the curved stainless counters, the bakery, the painted walls and the room in use.",
-   "note": "Sixteen views of the café and buffet.",
+   "note": "Fourteen views of the café and buffet.",
    "layout": "art",
    "shots": [],
    "groups": [
@@ -1038,9 +954,6 @@
       },
       {
        "ref": 26
-      },
-      {
-       "ref": 27
       }
      ]
     },
@@ -1049,8 +962,17 @@
      "cols": 2,
      "shots": [
       {
-       "ref": 28
+       "ref": 27
       },
+      {
+       "ref": 28
+      }
+     ]
+    },
+    {
+     "label": "The painted walls",
+     "cols": 2,
+     "shots": [
       {
        "ref": 29
       },
@@ -1060,7 +982,7 @@
      ]
     },
     {
-     "label": "The painted walls",
+     "label": "From above",
      "cols": 2,
      "shots": [
       {
@@ -1072,32 +994,20 @@
      ]
     },
     {
-     "label": "From above",
-     "cols": 2,
+     "label": "In the room",
+     "cols": 4,
      "shots": [
       {
        "ref": 33
       },
       {
        "ref": 34
-      }
-     ]
-    },
-    {
-     "label": "In the room",
-     "cols": 4,
-     "shots": [
+      },
       {
        "ref": 35
       },
       {
        "ref": 36
-      },
-      {
-       "ref": 37
-      },
-      {
-       "ref": 38
       }
      ]
     }
@@ -1204,7 +1114,7 @@
    "kicker": "The lobby and corridors",
    "title": "The way to the Bath",
    "lead": "The lobby wall and the two corridors that lead to the Bath doors.",
-   "note": "Nine views of the lobby and corridors.",
+   "note": "Sixteen views of the lobby and corridors.",
    "layout": "art",
    "shots": [],
    "groups": [
@@ -1212,6 +1122,18 @@
      "label": "The corridors",
      "cols": 2,
      "shots": [
+      {
+       "ref": 47
+      },
+      {
+       "ref": 48
+      },
+      {
+       "ref": 49
+      },
+      {
+       "ref": 50
+      },
       {
        "ref": 51
       },
@@ -1223,9 +1145,6 @@
       },
       {
        "ref": 54
-      },
-      {
-       "ref": 55
       }
      ]
     },
@@ -1233,6 +1152,9 @@
      "label": "In the lobby",
      "cols": 4,
      "shots": [
+      {
+       "ref": 55
+      },
       {
        "ref": 56
       },
@@ -1244,6 +1166,15 @@
       },
       {
        "ref": 59
+      },
+      {
+       "ref": 60
+      },
+      {
+       "ref": 61
+      },
+      {
+       "ref": 62
       }
      ]
     }
@@ -1265,23 +1196,8 @@
      "cols": 2,
      "shots": [
       {
-       "ref": 60
-      },
-      {
-       "ref": 61
-      },
-      {
-       "ref": 62
-      },
-      {
        "ref": 63
-      }
-     ]
-    },
-    {
-     "label": "At the basins",
-     "cols": 4,
-     "shots": [
+      },
       {
        "ref": 64
       },
@@ -1290,9 +1206,24 @@
       },
       {
        "ref": 66
-      },
+      }
+     ]
+    },
+    {
+     "label": "At the basins",
+     "cols": 4,
+     "shots": [
       {
        "ref": 67
+      },
+      {
+       "ref": 68
+      },
+      {
+       "ref": 69
+      },
+      {
+       "ref": 70
       }
      ]
     }
@@ -1308,7 +1239,7 @@
    "kicker": "THE SECOND FLOOR",
    "title": "The drawings, as issued",
    "lead": "The plan and its elevations on three A2 sheets. Open a sheet and zoom into the dimensions.",
-   "note": "Drawn from the ballroom model. The DWG below is the drawing file itself.",
+   "note": "Drawn from the ballroom model. The PDF below is the drawing file itself.",
    "groups": [
     {
      "label": "The sheets",
@@ -1341,10 +1272,10 @@
     }
    ],
    "download": {
-    "file": "files/ballroom-second-floor.dwg",
-    "name": "Ballroom second floor joud 2.dwg",
-    "label": "Download the drawing · DWG",
-    "kind": "DWG file"
+    "file": "files/comedy-palace-plan.pdf",
+    "name": "Comedy Palace plan.pdf",
+    "label": "Download the plan",
+    "kind": "PDF file"
    }
   },
   {
