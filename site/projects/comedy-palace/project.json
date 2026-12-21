@@ -1239,7 +1239,7 @@
    "kicker": "THE SECOND FLOOR",
    "title": "The drawings, as issued",
    "lead": "The plan and its elevations on three A2 sheets. Open a sheet and zoom into the dimensions.",
-   "note": "Drawn from the ballroom model. The PDF below is the drawing file itself.",
+   "note": "Drawn from the ballroom model. The DWG below is the drawing file itself.",
    "groups": [
     {
      "label": "The sheets",
@@ -1272,10 +1272,10 @@
     }
    ],
    "download": {
-    "file": "files/comedy-palace-plan.pdf",
-    "name": "Comedy Palace plan.pdf",
-    "label": "Download the plan",
-    "kind": "PDF file"
+    "file": "files/comedy-palace-shop-drawing-2.dwg",
+    "name": "Comedy Palace shop drawing 2.dwg",
+    "label": "Download the CAD drawing",
+    "kind": "DWG file"
    }
   },
   {
