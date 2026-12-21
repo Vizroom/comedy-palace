@@ -1238,7 +1238,7 @@
    "ratio": "4/3",
    "kicker": "THE SECOND FLOOR",
    "title": "The drawings, as issued",
-   "lead": "The plan and its elevations on three A2 sheets. Open a sheet and zoom into the dimensions.",
+   "lead": "The plan, the elevations and the reflected ceiling plan, on three A2 sheets. Open a sheet and zoom into the dimensions.",
    "note": "Drawn from the ballroom model. The DWG below is the drawing file itself.",
    "groups": [
     {
@@ -1257,16 +1257,16 @@
        "raw": 1,
        "thumb": "images/sheets/s02-t.webp",
        "code": "02",
-       "title": "Theatre elevations",
-       "note": "The longitudinal section through the auditorium wall, with the chair and table details and the material legend."
+       "title": "Elevations",
+       "note": "The theatre and room elevations: the VIP room, the lobby walls, the café and restaurant, and the auditorium sections."
       },
       {
        "file": "images/sheets/s03.webp",
        "raw": 1,
        "thumb": "images/sheets/s03-t.webp",
        "code": "03",
-       "title": "Elevations",
-       "note": "Artwork and wardrobe, the vanity and lounge elevations, and the partition notes."
+       "title": "Reflected ceiling plan",
+       "note": "The ceiling set-out over the auditorium, with the disc ceiling and the cornice detail."
       }
      ]
     }
