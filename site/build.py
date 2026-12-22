@@ -263,9 +263,16 @@ def main():
             sys.exit('missing file: %s (from %s)' % (rel, os.path.basename(proj_path)))
         # raw files are already encoded for the web (drawing sheets): copy them
         # byte for byte instead of putting them through the photograph pipeline.
-        if raw and ASSETS_DIR:
+        # This holds for the single-file build too: a drawing sheet inlined at
+        # CP_MAX_EDGE loses the detail the zoom is there to show.
+        if raw:
             with open(path, 'rb') as fh:
-                return write_asset(fh.read(), path)
+                blob = fh.read()
+            if ASSETS_DIR:
+                return write_asset(blob, path)
+            ext = os.path.splitext(path)[1].lower()
+            mime = MIME.get(ext) or mimetypes.guess_type(path)[0] or 'application/octet-stream'
+            return 'data:%s;base64,%s' % (mime, base64.b64encode(blob).decode('ascii'))
         return data_uri(path)
 
     title = cfg.get('title') or 'Project name'
