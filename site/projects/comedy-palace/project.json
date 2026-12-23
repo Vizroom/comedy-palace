@@ -1388,7 +1388,7 @@
    "ratio": "16/9",
    "kicker": "FURNITURE & JOINERY",
    "title": "Every piece, drawn",
-   "lead": "The R03 furniture set, piece by piece: each study carries its code, its sizes and its elevations. Tap one to read the dimensions.",
+   "lead": "The R03 furniture set, piece by piece: 28 dimensioned studies, each with its code, its sizes and its elevations. Tap one to read the dimensions.",
    "note": "Dimensioned design studies. Verify sizes, clearances and fixings against the model before fabrication.",
    "groups": [
     {
@@ -1400,7 +1400,7 @@
        "thumb": "images/furn/f01-t.webp",
        "code": "A01",
        "title": "VIP tub chair",
-       "note": "Qty 24 · 820 × 800 × 780 mm"
+       "note": "Qty 20 · 820 × 800 × 780 mm"
       },
       {
        "file": "images/furn/f02.webp",
@@ -1408,15 +1408,15 @@
        "thumb": "images/furn/f02-t.webp",
        "code": "A02",
        "title": "VIP drinks table",
-       "note": "Qty 6 · 650 × 650 × 520 mm"
+       "note": "Qty 5 · 650 × 650 × 520 mm"
       },
       {
        "file": "images/furn/f03.webp",
        "raw": 1,
        "thumb": "images/furn/f03-t.webp",
        "code": "A03",
-       "title": "Theatre recliners",
-       "note": "Qty 39 · 900 × 900 × 900 mm closed · 1650 mm fully reclined"
+       "title": "Fixed upholstered row",
+       "note": "Qty 80 seats · 1340 × 640 mm pair · 40 pairs with shared centre arms"
       },
       {
        "file": "images/furn/f04.webp",
@@ -1443,7 +1443,7 @@
        "file": "images/furn/f06.webp",
        "raw": 1,
        "thumb": "images/furn/f06-t.webp",
-       "code": "L02",
+       "code": "L01",
        "title": "Modular sofa",
        "note": "Qty 1 · 2880 × 1050 × 795 mm"
       },
@@ -1451,15 +1451,15 @@
        "file": "images/furn/f07.webp",
        "raw": 1,
        "thumb": "images/furn/f07-t.webp",
-       "code": "L03",
+       "code": "L02",
        "title": "Reclining armchair",
-       "note": "Qty 3 · 930 × 980 × 1010 mm"
+       "note": "Qty 3 · 930 × 980 × 1010 mm closed · 1650 mm extended"
       },
       {
        "file": "images/furn/f08.webp",
        "raw": 1,
        "thumb": "images/furn/f08-t.webp",
-       "code": "L04",
+       "code": "L03",
        "title": "Low stone table",
        "note": "Qty 1 · 850 × 850 × 360 mm"
       },
@@ -1467,7 +1467,7 @@
        "file": "images/furn/f09.webp",
        "raw": 1,
        "thumb": "images/furn/f09-t.webp",
-       "code": "L05",
+       "code": "L04",
        "title": "Drum side table",
        "note": "Qty 1 · 400 × 400 × 490 mm"
       },
@@ -1475,7 +1475,7 @@
        "file": "images/furn/f10.webp",
        "raw": 1,
        "thumb": "images/furn/f10-t.webp",
-       "code": "L06",
+       "code": "L05",
        "title": "Pedestal lamp table",
        "note": "Qty 2 · 500 × 500 × 540 mm"
       },
@@ -1483,7 +1483,7 @@
        "file": "images/furn/f11.webp",
        "raw": 1,
        "thumb": "images/furn/f11-t.webp",
-       "code": "L07",
+       "code": "L06",
        "title": "Media console",
        "note": "Qty 1 · 2500 × 420 × 330 mm"
       }
@@ -1496,7 +1496,7 @@
        "file": "images/furn/f12.webp",
        "raw": 1,
        "thumb": "images/furn/f12-t.webp",
-       "code": "L08",
+       "code": "D01",
        "title": "Vanity chair",
        "note": "Qty 1 · 760 × 620 × 735 mm"
       },
@@ -1504,7 +1504,7 @@
        "file": "images/furn/f13.webp",
        "raw": 1,
        "thumb": "images/furn/f13-t.webp",
-       "code": "L09",
+       "code": "D02",
        "title": "Dressing bench",
        "note": "Qty 1 · 1500 × 520 × 450 mm"
       },
@@ -1512,7 +1512,7 @@
        "file": "images/furn/f14.webp",
        "raw": 1,
        "thumb": "images/furn/f14-t.webp",
-       "code": "D01",
+       "code": "D03",
        "title": "Floating vanity",
        "note": "Qty 1 · 1600 × 500 × 780 mm"
       },
@@ -1520,7 +1520,7 @@
        "file": "images/furn/f15.webp",
        "raw": 1,
        "thumb": "images/furn/f15-t.webp",
-       "code": "D02",
+       "code": "D04",
        "title": "Open wardrobe",
        "note": "Qty 1 · 2400 × 620 × 2500 mm"
       },
@@ -1528,7 +1528,7 @@
        "file": "images/furn/f16.webp",
        "raw": 1,
        "thumb": "images/furn/f16-t.webp",
-       "code": "D03",
+       "code": "D05",
        "title": "Display plinth",
        "note": "Qty 1 · 360 × 360 × 730 mm"
       }
@@ -1543,7 +1543,7 @@
        "thumb": "images/furn/f17-t.webp",
        "code": "C01",
        "title": "Café dining chair",
-       "note": "Qty 1 · 480 × 535 × 825 mm"
+       "note": "Qty 18 · 480 × 535 × 825 mm"
       },
       {
        "file": "images/furn/f18.webp",
@@ -1551,7 +1551,7 @@
        "thumb": "images/furn/f18-t.webp",
        "code": "C02",
        "title": "Café lounge chair",
-       "note": "Qty 3 · 560 × 575 × 790 mm"
+       "note": "Qty 4 · 560 × 575 × 790 mm"
       },
       {
        "file": "images/furn/f19.webp",
@@ -1635,7 +1635,7 @@
        "raw": 1,
        "thumb": "images/furn/f28-t.webp",
        "code": "W01",
-       "title": "Washroom vanity",
+       "title": "Washroom basins",
        "note": "Qty 8 · 3600 × 600 × 850 mm · basin Ø420"
       }
      ]
