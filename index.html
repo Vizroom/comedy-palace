@@ -578,7 +578,7 @@ groups.forEach(function(g,gx){var shots=g.shots||[],start=gi;gi+=shots.length;
   gh+=shots.map(function(s,k){var i=start+k;
     var num=('0'+(i+1)).slice(-2);var sheet=room.layout==='sheets';
     var lead=(room.layout==='art'||sheet)?'':(i===0?' is-lead':'');
-    var im=sheet?__pic({src:s.thumb||s.src,title:s.title},'(max-width:640px) 92vw, (max-width:1024px) 46vw, 32vw',' loading="lazy" decoding="async"'):__pic(s,'(max-width:640px) 92vw, (max-width:1024px) 46vw, 32vw',' decoding="async"');
+    var im=sheet?__pic({src:s.thumb||s.src,title:s.title},'(max-width:640px) 92vw, (max-width:1024px) 46vw, 32vw',' loading="lazy"'):__pic(s,'(max-width:640px) 92vw, (max-width:1024px) 46vw, 32vw',' decoding="async"');
     return '<button type="button" class="cp-tilt'+lead+'" data-i="'+i+'">'+im+'<i class="cp-glare"></i><span class="cp-cap"><b>'+s.title+'</b><small>'+((sheet&&s.code)?s.code:num)+'</small></span>'+(room.layout==='art'&&s.note?'<span class="cp-artnote">'+s.note+'</span>':'')+'</button>';
   }).join('')+'</div>';
 });
